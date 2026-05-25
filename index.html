@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Project 1 responsive frontend interface built with semantic HTML, CSS Grid, Flexbox, and basic JavaScript."
+    />
+    <title>Responsive Architecture Studio | Project 1</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand-mark" href="#top" aria-label="Responsive Architecture Studio home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M4 6.5 12 3l8 3.5v11L12 21l-8-3.5v-11Z" />
+              <path d="M8 9h8M8 12h8M8 15h5" />
+            </svg>
+          </span>
+          <span>
+            <strong>Responsive Architecture</strong>
+            <small>Project 1</small>
+          </span>
+        </a>
+
+        <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-label="Open navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+
+        <div class="nav-links" data-nav-menu>
+          <a href="#blueprint">Blueprint</a>
+          <a href="#system">System</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#audit">Audit</a>
+          <a href="#handoff">Handoff</a>
+        </div>
+
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch color mode" title="Switch color mode">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            <circle cx="12" cy="12" r="4" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero-band section-band" id="top" aria-labelledby="hero-title">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">DecodeLabs full stack development kit</p>
+            <h1 id="hero-title">Responsive Architecture Studio</h1>
+            <p class="hero-lede">
+              A mobile-first interface that turns the Project 1 brief into a polished, accessible, and interactive frontend.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <button class="button button-primary" type="button" data-run-audit>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M5 12.5 9 16l10-11" />
+                </svg>
+                Launch Audit
+              </button>
+              <a class="button button-secondary" href="#blueprint">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 19V5h16v14H4Z" />
+                  <path d="M8 9h8M8 13h5" />
+                </svg>
+                View Blueprint
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-visual reveal" aria-label="Responsive interface preview">
+            <img
+              src="assets/responsive-architecture-studio.png"
+              width="1600"
+              height="1100"
+              alt="Laptop, tablet, and phone showing a responsive web interface blueprint."
+              fetchpriority="high"
+            />
+            <figcaption>
+              <span>HTML5</span>
+              <span>CSS Grid</span>
+              <span>Flexbox</span>
+              <span>JavaScript</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="section-inner hero-metrics" aria-label="Project quality targets">
+          <article class="metric-card reveal">
+            <span class="metric-value">01</span>
+            <h2>Mobile-first</h2>
+            <p>Single-column foundation that expands at tablet and desktop breakpoints.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-value">02</span>
+            <h2>Semantic</h2>
+            <p>Landmarks, headings, buttons, labels, and alt text built for assistive technology.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-value">03</span>
+            <h2>Interactive</h2>
+            <p>Preview modes, persistent roadmap state, color mode, and live quality audit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band blueprint-band" id="blueprint" aria-labelledby="blueprint-title">
+        <div class="section-inner section-heading reveal">
+          <p class="eyebrow">Pillar 1</p>
+          <h2 id="blueprint-title">Strategy and the Blueprint</h2>
+          <p>
+            Research, wireframe, then validate. The interface starts simple, prioritizes hierarchy, and only expands once the structure works.
+          </p>
+        </div>
+
+        <div class="section-inner blueprint-layout">
+          <article class="studio-panel preview-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Responsive lab</p>
+                <h3>Breakpoint Preview</h3>
+              </div>
+              <div class="segmented-control" role="group" aria-label="Preview viewport">
+                <button type="button" data-preview-mode="mobile" aria-pressed="true">Mobile</button>
+                <button type="button" data-preview-mode="tablet" aria-pressed="false">Tablet</button>
+                <button type="button" data-preview-mode="desktop" aria-pressed="false">Desktop</button>
+              </div>
+            </div>
+
+            <div class="device-stage">
+              <div class="device-preview" data-device-preview data-mode="mobile" aria-label="Responsive mock interface">
+                <header class="mock-header">
+                  <span class="mock-logo"></span>
+                  <span class="mock-line short"></span>
+                  <span class="mock-chip"></span>
+                </header>
+                <main class="mock-main">
+                  <section class="mock-hero"></section>
+                  <aside class="mock-sidebar"></aside>
+                  <article class="mock-card"></article>
+                  <article class="mock-card"></article>
+                </main>
+                <footer class="mock-footer"></footer>
+              </div>
+            </div>
+          </article>
+
+          <div class="requirement-grid" aria-label="Responsive requirements">
+            <article class="requirement-card reveal">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M5 4h14v16H5V4Z" />
+                  <path d="M8 8h8M8 12h8M8 16h5" />
+                </svg>
+              </span>
+              <h3>HTML5 Infrastructure</h3>
+              <p>Uses structural landmarks instead of layout-only containers.</p>
+            </article>
+            <article class="requirement-card reveal">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M4 5h16v14H4V5Z" />
+                  <path d="M8 5v14M4 10h16" />
+                </svg>
+              </span>
+              <h3>CSS3 Layout</h3>
+              <p>Grid handles macro structure. Flexbox handles component alignment.</p>
+            </article>
+            <article class="requirement-card reveal">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M8 9 4 12l4 3M16 9l4 3-4 3M14 5l-4 14" />
+                </svg>
+              </span>
+              <h3>JavaScript Logic</h3>
+              <p>Stateful controls, local persistence, and live interface feedback.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band system-band" id="system" aria-labelledby="system-title">
+        <div class="section-inner section-heading reveal">
+          <p class="eyebrow">Pillar 2</p>
+          <h2 id="system-title">Visual Design and 2025 Aesthetics</h2>
+          <p>
+            Warm, grounded, and precise. The color system follows the brief while adding contrast and utility tones for production use.
+          </p>
+        </div>
+
+        <div class="section-inner system-grid">
+          <article class="studio-panel palette-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Color system</p>
+                <h3>Warm and Grounded</h3>
+              </div>
+            </div>
+            <ul class="swatch-list" aria-label="Project color palette">
+              <li>
+                <span class="swatch mocha"></span>
+                <strong>Mocha Mousse</strong>
+                <small>#A5956F</small>
+              </li>
+              <li>
+                <span class="swatch blue"></span>
+                <strong>Ethereal Blue</strong>
+                <small>#ADD4E0</small>
+              </li>
+              <li>
+                <span class="swatch grey"></span>
+                <strong>Moonlit Grey</strong>
+                <small>#F2F0EA</small>
+              </li>
+              <li>
+                <span class="swatch sage"></span>
+                <strong>Accessible Sage</strong>
+                <small>#2F6F5E</small>
+              </li>
+            </ul>
+          </article>
+
+          <article class="studio-panel typography-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Typography</p>
+                <h3>Two-family System</h3>
+              </div>
+            </div>
+            <div class="type-spec">
+              <p class="type-display">The future of digital craft</p>
+              <p class="type-body">Design blends precision with empathy. Readability stays steady across every viewport.</p>
+            </div>
+            <dl class="spec-list">
+              <div>
+                <dt>Headlines</dt>
+                <dd>Inter, system sans</dd>
+              </div>
+              <div>
+                <dt>Body</dt>
+                <dd>Open Sans style stack</dd>
+              </div>
+              <div>
+                <dt>Weights</dt>
+                <dd>400, 600, 800</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="studio-panel empathy-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Research</p>
+                <h3>Empathy Map</h3>
+              </div>
+            </div>
+            <div class="empathy-map" aria-label="Empathy map">
+              <article>
+                <h4>Says</h4>
+                <p>I need the interface to feel clear immediately.</p>
+              </article>
+              <article>
+                <h4>Thinks</h4>
+                <p>The content should guide me without visual noise.</p>
+              </article>
+              <article>
+                <h4>Does</h4>
+                <p>Scans headings, tests controls, and checks mobile flow.</p>
+              </article>
+              <article>
+                <h4>Feels</h4>
+                <p>Confident when hierarchy, contrast, and feedback are obvious.</p>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band roadmap-band" id="roadmap" aria-labelledby="roadmap-title">
+        <div class="section-inner section-heading reveal">
+          <p class="eyebrow">Execution roadmap</p>
+          <h2 id="roadmap-title">Build, Validate, Refine</h2>
+          <p>
+            The checklist mirrors the brief: discovery, wireframe, semantics, style, logic, and audit.
+          </p>
+        </div>
+
+        <div class="section-inner roadmap-layout">
+          <article class="studio-panel progress-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Progress</p>
+                <h3 data-progress-label>0% Complete</h3>
+              </div>
+              <button class="button button-ghost" type="button" data-reset-roadmap>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 4v6h6M20 20v-6h-6" />
+                  <path d="M5.5 15a7 7 0 0 0 11 2M18.5 9a7 7 0 0 0-11-2" />
+                </svg>
+                Reset
+              </button>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <span data-progress-bar></span>
+            </div>
+            <ol class="roadmap-list" aria-label="Project execution checklist">
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="discovery" checked />
+                  <span>Discovery: define the user problem.</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="wireframe" checked />
+                  <span>Wireframe: prove hierarchy in grayscale.</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="semantics" checked />
+                  <span>Semantics: structure the page with landmarks.</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="style" checked />
+                  <span>Style: apply the 2025 palette and spacing system.</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="logic" checked />
+                  <span>Logic: add state, feedback, and persistence.</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" data-roadmap-item="audit" />
+                  <span>Audit: verify performance stability and accessibility.</span>
+                </label>
+              </li>
+            </ol>
+          </article>
+
+          <aside class="studio-panel standards-panel reveal" aria-labelledby="standards-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Standards</p>
+                <h3 id="standards-title">Quality Gates</h3>
+              </div>
+            </div>
+            <ul class="quality-list">
+              <li>
+                <strong>Semantic integrity</strong>
+                <span>Header, nav, main, article, section, and footer are present.</span>
+              </li>
+              <li>
+                <strong>Universal access</strong>
+                <span>Keyboard-friendly controls, visible focus, readable contrast.</span>
+              </li>
+              <li>
+                <strong>Responsive strategy</strong>
+                <span>Mobile foundation with 768px and 1024px expansions.</span>
+              </li>
+              <li>
+                <strong>Stable layout</strong>
+                <span>Reserved media dimensions, predictable tool surfaces, low shift risk.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-band audit-band" id="audit" aria-labelledby="audit-title">
+        <div class="section-inner section-heading reveal">
+          <p class="eyebrow">Pillar 3</p>
+          <h2 id="audit-title">Implementation Audit</h2>
+          <p>
+            A live readiness check evaluates semantic structure, image stability, interactive affordances, and accessibility foundations.
+          </p>
+        </div>
+
+        <div class="section-inner audit-grid">
+          <article class="score-card reveal">
+            <span class="score-ring" style="--score: 0" data-score-ring>
+              <strong data-score-value>0</strong>
+            </span>
+            <h3>Readiness Score</h3>
+            <p data-audit-summary>Run the audit to verify the interface.</p>
+            <button class="button button-primary" type="button" data-run-audit>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M3 12h4l3 8 4-16 3 8h4" />
+              </svg>
+              Run Audit
+            </button>
+          </article>
+
+          <article class="studio-panel audit-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Checks</p>
+                <h3>Interface Results</h3>
+              </div>
+            </div>
+            <ul class="audit-list" data-audit-list aria-live="polite">
+              <li>Semantic landmarks pending</li>
+              <li>Media stability pending</li>
+              <li>Control accessibility pending</li>
+              <li>Responsive behavior pending</li>
+            </ul>
+          </article>
+
+          <article class="studio-panel performance-panel reveal">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Signals</p>
+                <h3>LCP, CLS, Access</h3>
+              </div>
+            </div>
+            <dl class="signal-grid">
+              <div>
+                <dt data-lcp-value>Ready</dt>
+                <dd>LCP proxy</dd>
+              </div>
+              <div>
+                <dt data-cls-value>Stable</dt>
+                <dd>CLS guard</dd>
+              </div>
+              <div>
+                <dt data-a11y-value>Pending</dt>
+                <dd>Accessibility</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band handoff-band" id="handoff" aria-labelledby="handoff-title">
+        <div class="section-inner section-heading reveal">
+          <p class="eyebrow">Submission pack</p>
+          <h2 id="handoff-title">Ready to Present</h2>
+          <p>
+            A final project handoff area that maps every requirement, validates submission details, and exports a concise report.
+          </p>
+        </div>
+
+        <div class="section-inner handoff-grid">
+          <article class="studio-panel matrix-panel reveal" aria-labelledby="matrix-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Requirement matrix</p>
+                <h3 id="matrix-title">PDF Brief Coverage</h3>
+              </div>
+            </div>
+            <ul class="matrix-list" aria-label="Project requirement coverage">
+              <li>
+                <strong>Pure HTML, CSS, JavaScript</strong>
+                <span>Implemented without frameworks or UI libraries.</span>
+                <mark>Ready</mark>
+              </li>
+              <li>
+                <strong>Responsive layout</strong>
+                <span>Mobile-first with tablet and desktop breakpoints.</span>
+                <mark>Ready</mark>
+              </li>
+              <li>
+                <strong>Clean user-friendly UI</strong>
+                <span>Warm palette, strong hierarchy, polished interactions.</span>
+                <mark>Ready</mark>
+              </li>
+              <li>
+                <strong>Accessibility and semantics</strong>
+                <span>Landmarks, named controls, focus states, reduced motion.</span>
+                <mark>Ready</mark>
+              </li>
+            </ul>
+          </article>
+
+          <article class="studio-panel submission-panel reveal" aria-labelledby="submission-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Project form</p>
+                <h3 id="submission-title">Submission Details</h3>
+              </div>
+            </div>
+
+            <form class="handoff-form" data-handoff-form novalidate>
+              <div class="form-field">
+                <label for="student-name">Student name</label>
+                <input id="student-name" name="studentName" type="text" autocomplete="name" placeholder="Enter your name" required />
+                <small data-error-for="studentName"></small>
+              </div>
+
+              <div class="form-field">
+                <label for="project-title">Project title</label>
+                <input id="project-title" name="projectTitle" type="text" value="Responsive Architecture Studio" required />
+                <small data-error-for="projectTitle"></small>
+              </div>
+
+              <div class="form-field">
+                <label for="review-notes">Review notes</label>
+                <textarea id="review-notes" name="reviewNotes" rows="4" placeholder="Mention one thing you want the reviewer to notice."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="button button-primary" type="submit">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M5 12.5 9 16l10-11" />
+                  </svg>
+                  Save Details
+                </button>
+                <button class="button button-secondary" type="button" data-download-report>
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 3v12" />
+                    <path d="m7 10 5 5 5-5" />
+                    <path d="M5 21h14" />
+                  </svg>
+                  Download Report
+                </button>
+              </div>
+              <p class="form-status" data-form-status aria-live="polite">Details are stored only in this browser.</p>
+            </form>
+          </article>
+
+          <aside class="studio-panel report-panel reveal" aria-labelledby="report-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Live summary</p>
+                <h3 id="report-title">Reviewer Snapshot</h3>
+              </div>
+            </div>
+            <div class="report-preview" data-report-preview>
+              <p><strong>Project:</strong> Responsive Architecture Studio</p>
+              <p><strong>Status:</strong> Ready for frontend review</p>
+              <p><strong>Stack:</strong> HTML, CSS, JavaScript</p>
+              <p><strong>Highlights:</strong> Responsive preview, roadmap state, live audit, accessible interactions.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner footer-grid">
+        <div>
+          <strong>DecodeLabs Project 1</strong>
+          <p>Responsive frontend interface using HTML, CSS, and basic JavaScript.</p>
+        </div>
+        <address>
+          <a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a>
+          <a href="https://www.decodelabs.tech">www.decodelabs.tech</a>
+          <span>Greater Lucknow, India</span>
+        </address>
+      </div>
+    </footer>
+
+    <div class="detail-modal" data-card-modal hidden>
+      <div class="modal-backdrop" data-close-card></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="card-modal-title" aria-describedby="card-modal-body">
+        <button class="icon-button modal-close" type="button" data-close-card aria-label="Close card details">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <p class="eyebrow" data-card-kicker>Project detail</p>
+        <h2 id="card-modal-title" data-card-title>Card title</h2>
+        <p id="card-modal-body" data-card-body></p>
+        <ul class="modal-points" data-card-points></ul>
+      </section>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
